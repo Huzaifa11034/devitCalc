@@ -1,0 +1,7 @@
+{
+  "name": "Debit Calc",
+  "description": "An outstanding personal expenditure calculation app with daily/monthly debit tracking, category management, and visual expense overview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
